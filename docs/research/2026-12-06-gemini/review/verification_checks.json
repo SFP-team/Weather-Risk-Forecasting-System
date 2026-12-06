@@ -1,0 +1,1052 @@
+{
+ "made_from": "reports/ui_snapshots.json (stage_thermal_v3, 50 h), benchmark_sites.json, rma-col, rma-sobtpu, station-truth daily_pairs, met_daily, the hourly archive and the ARS Poplarville table",
+ "production_system_rules": {
+  "sites": 46,
+  "winters_per_site": [
+   15
+  ],
+  "app_chill_hour_cutoffs_100_300": 35,
+  "gemini_chill_portion_cutoffs_10_25_per_winter": 36,
+  "gemini_cutoffs_on_15_year_mean": 40,
+  "gemini_per_winter_misses": {
+   "us-fl-sebring": [
+    "evergreen",
+    "T"
+   ],
+   "us-fl-citra": [
+    "deciduous",
+    "T"
+   ],
+   "ar-famailla-tucuman": [
+    "semi_evergreen",
+    "D"
+   ],
+   "co-guasca-cundinamarca": [
+    "evergreen",
+    "T"
+   ],
+   "es-hu-moguer": [
+    "mixed",
+    "D"
+   ],
+   "pt-odemira-sao-teotonio": [
+    "mixed",
+    "D"
+   ],
+   "ma-larache-loukkos": [
+    "mixed",
+    "T"
+   ],
+   "ma-agadir-souss": [
+    "mixed",
+    "T"
+   ],
+   "za-wc-wolseley": [
+    "evergreen",
+    "D"
+   ],
+   "cn-yn-mengzi": [
+    "evergreen",
+    "D"
+   ]
+  },
+  "best_fit_on_all_sites_ch": {
+   "exact": 36,
+   "cutoffs": [
+    100,
+    290
+   ]
+  },
+  "leave_one_region_out_ch": 32,
+  "leave_one_country_out_ch": 33,
+  "best_fit_on_all_sites_cp": {
+   "exact": 38,
+   "cutoffs": [
+    11,
+    29
+   ]
+  },
+  "leave_one_region_out_cp": 35,
+  "leave_one_country_out_cp": 36
+ },
+ "insured_freeze_losses": {
+  "definition": "loss year = freeze and frost indemnity of at least 5% of county liability; skill = AUROC of the within-site rank",
+  "county_years": 141,
+  "loss_years": 27,
+  "sites": 10,
+  "model_bloom_freeze_days": {
+   "auroc": 0.568,
+   "p05": 0.46,
+   "p95": 0.69
+  },
+  "model_any_stage_freeze_days": {
+   "auroc": 0.447,
+   "p05": 0.34,
+   "p95": 0.56
+  },
+  "grid_nights_in_published_spring_window": {
+   "auroc": 0.515,
+   "p05": 0.42,
+   "p95": 0.62
+  },
+  "grid_lowest_in_published_spring_window": {
+   "auroc": 0.586,
+   "p05": 0.47,
+   "p95": 0.7
+  },
+  "worst_years_10pct": {
+   "n": 13,
+   "model_flagged_bloom_freeze": 7,
+   "grid_night_in_window": 9,
+   "rows": [
+    [
+     "us-ga-alma",
+     2017,
+     0.61,
+     0,
+     -4.1,
+     "2017-01-12"
+    ],
+    [
+     "us-ga-alma",
+     2022,
+     0.56,
+     3,
+     -3.1,
+     "2021-12-19"
+    ],
+    [
+     "us-nc-elizabethtown",
+     2017,
+     0.5,
+     6,
+     -5.4,
+     "2017-01-22"
+    ],
+    [
+     "us-fl-citra",
+     2022,
+     0.42,
+     0,
+     -0.1,
+     "2022-02-19"
+    ],
+    [
+     "us-ga-homerville",
+     2017,
+     0.27,
+     0,
+     -3.3,
+     "2017-01-14"
+    ],
+    [
+     "us-ga-alma",
+     2018,
+     0.25,
+     0,
+     -0.6,
+     "2018-02-13"
+    ],
+    [
+     "us-ga-homerville",
+     2018,
+     0.21,
+     0,
+     0.2,
+     "2018-02-10"
+    ],
+    [
+     "us-ga-homerville",
+     2022,
+     0.18,
+     1,
+     -2.5,
+     "2021-12-18"
+    ],
+    [
+     "us-fl-waldo",
+     2012,
+     0.18,
+     1,
+     -3.2,
+     "2012-01-22"
+    ],
+    [
+     "us-fl-plant-city",
+     2020,
+     0.18,
+     0,
+     -0.8,
+     "2020-02-14"
+    ],
+    [
+     "us-ga-alma",
+     2015,
+     0.17,
+     9,
+     -5.7,
+     "2015-01-04"
+    ],
+    [
+     "us-ga-homerville",
+     2012,
+     0.12,
+     3,
+     -4.8,
+     "2012-01-11"
+    ],
+    [
+     "us-nc-elizabethtown",
+     2022,
+     0.11,
+     16,
+     -5.5,
+     "2022-01-03"
+    ]
+   ]
+  },
+  "no_loss_years_under_1pct": {
+   "n": 69,
+   "model_flagged_bloom_freeze": 18,
+   "grid_night_in_window": 24
+  },
+  "night_pairs": 79813,
+  "night_pairs_dropped_over_10C_apart": 95,
+  "station_check": {
+   "county_years": 134,
+   "loss_years": 26,
+   "station_lowest": {
+    "auroc": 0.594,
+    "p05": 0.5,
+    "p95": 0.69
+   },
+   "grid_lowest": {
+    "auroc": 0.57,
+    "p05": 0.47,
+    "p95": 0.68
+   },
+   "station_nights": {
+    "auroc": 0.573,
+    "p05": 0.47,
+    "p95": 0.68
+   },
+   "grid_nights": {
+    "auroc": 0.515,
+    "p05": 0.41,
+    "p95": 0.63
+   },
+   "grid_minus_station_lowest_mean_c": -0.07
+  },
+  "station_check_one_month_earlier": {
+   "county_years": 132,
+   "loss_years": 24,
+   "station_lowest": {
+    "auroc": 0.555,
+    "p05": 0.46,
+    "p95": 0.65
+   },
+   "grid_lowest": {
+    "auroc": 0.487,
+    "p05": 0.39,
+    "p95": 0.59
+   },
+   "station_nights": {
+    "auroc": 0.466,
+    "p05": 0.36,
+    "p95": 0.56
+   },
+   "grid_nights": {
+    "auroc": 0.442,
+    "p05": 0.33,
+    "p95": 0.55
+   },
+   "grid_minus_station_lowest_mean_c": -0.19
+  }
+ },
+ "poplarville_dates": {
+  "observed": {
+   "2021": {
+    "genotypes_bloom": 166,
+    "genotypes_ripening": 160,
+    "bloom_day_p05_p50_p95": [
+     46.6,
+     66.0,
+     84.8
+    ],
+    "ripening_day_p05_p50_p95": [
+     124.0,
+     130.4,
+     145.5
+    ],
+    "fruit_development_days_p05_p50_p95": [
+     52.2,
+     66.0,
+     85.0
+    ]
+   },
+   "2022": {
+    "genotypes_bloom": 182,
+    "genotypes_ripening": 176,
+    "bloom_day_p05_p50_p95": [
+     45.0,
+     60.9,
+     91.0
+    ],
+    "ripening_day_p05_p50_p95": [
+     124.0,
+     130.8,
+     142.2
+    ],
+    "fruit_development_days_p05_p50_p95": [
+     46.8,
+     69.2,
+     83.2
+    ]
+   }
+  },
+  "florida_cultivars": {
+   "names": [
+    "Arcadia",
+    "Avanti",
+    "Emerald",
+    "Farthing",
+    "Jewel",
+    "Meadowlark",
+    "Misty",
+    "SantaFe",
+    "Sharpblue",
+    "Snowchaser",
+    "SpringHigh",
+    "Star",
+    "Windsor"
+   ],
+   "median_bloom_day": {
+    "2021": 56.0,
+    "2022": 49.0
+   },
+   "median_ripening_day": {
+    "2021": 125.5,
+    "2022": 126.3
+   }
+  },
+  "observed_2022_minus_2021_days": {
+   "bloom": {
+    "genotypes": 165,
+    "median": -3.0,
+    "p10": -13.0,
+    "p90": 9.0
+   },
+   "ripening": {
+    "genotypes": 155,
+    "median": -0.5,
+    "p10": -6.9,
+    "p90": 4.7
+   }
+  },
+  "poplarville": {
+   "50": {
+    "years": {
+     "2021": {
+      "flowering": [
+       "2021-01-25",
+       "2021-03-20"
+      ],
+      "harvest": [
+       "2021-04-24",
+       "2021-06-04"
+      ],
+      "bloom_midpoint_minus_observed_median_days": -14.0,
+      "harvest_midpoint_minus_observed_median_days": 4.1,
+      "bloom_dates_inside_window": [
+       140,
+       166
+      ],
+      "ripening_dates_inside_window": [
+       159,
+       160
+      ],
+      "bloom_midpoint_to_harvest_midpoint_days": 82.5,
+      "flowering_start_minus_florida_median_days": -31.0,
+      "flowering_midpoint_minus_florida_median_days": -4.0,
+      "harvest_start_minus_florida_ripening_median_days": -11.5,
+      "flowering_midpoint_day": 52.0
+     },
+     "2022": {
+      "flowering": [
+       "2021-12-25",
+       "2022-02-27"
+      ],
+      "harvest": [
+       "2022-04-12",
+       "2022-05-21"
+      ],
+      "bloom_midpoint_minus_observed_median_days": -34.9,
+      "harvest_midpoint_minus_observed_median_days": -9.2,
+      "bloom_dates_inside_window": [
+       62,
+       182
+      ],
+      "ripening_dates_inside_window": [
+       163,
+       176
+      ],
+      "bloom_midpoint_to_harvest_midpoint_days": 95.5,
+      "flowering_start_minus_florida_median_days": -55.0,
+      "flowering_midpoint_minus_florida_median_days": -23.0,
+      "harvest_start_minus_florida_ripening_median_days": -24.3,
+      "flowering_midpoint_day": 26.0
+     }
+    },
+    "model_flowering_midpoint_2022_minus_2021_days": -26.0
+   },
+   "100": {
+    "years": {
+     "2021": {
+      "flowering": [
+       "2021-02-25",
+       "2021-03-29"
+      ],
+      "harvest": [
+       "2021-05-01",
+       "2021-06-09"
+      ],
+      "bloom_midpoint_minus_observed_median_days": 6.0,
+      "harvest_midpoint_minus_observed_median_days": 10.1,
+      "bloom_dates_inside_window": [
+       138,
+       166
+      ],
+      "ripening_dates_inside_window": [
+       160,
+       160
+      ],
+      "bloom_midpoint_to_harvest_midpoint_days": 68.5,
+      "flowering_start_minus_florida_median_days": 0.0,
+      "flowering_midpoint_minus_florida_median_days": 16.0,
+      "harvest_start_minus_florida_ripening_median_days": -4.5,
+      "flowering_midpoint_day": 72.0
+     },
+     "2022": {
+      "flowering": [
+       "2021-12-29",
+       "2022-03-07"
+      ],
+      "harvest": [
+       "2022-04-16",
+       "2022-05-24"
+      ],
+      "bloom_midpoint_minus_observed_median_days": -28.9,
+      "harvest_midpoint_minus_observed_median_days": -5.8,
+      "bloom_dates_inside_window": [
+       125,
+       182
+      ],
+      "ripening_dates_inside_window": [
+       172,
+       176
+      ],
+      "bloom_midpoint_to_harvest_midpoint_days": 93.0,
+      "flowering_start_minus_florida_median_days": -51.0,
+      "flowering_midpoint_minus_florida_median_days": -17.0,
+      "harvest_start_minus_florida_ripening_median_days": -20.3,
+      "flowering_midpoint_day": 32.0
+     }
+    },
+    "model_flowering_midpoint_2022_minus_2021_days": -40.0
+   },
+   "150": {
+    "years": {
+     "2021": {
+      "flowering": [
+       "2021-02-25",
+       "2021-03-29"
+      ],
+      "harvest": [
+       "2021-05-01",
+       "2021-06-09"
+      ],
+      "bloom_midpoint_minus_observed_median_days": 6.0,
+      "harvest_midpoint_minus_observed_median_days": 10.1,
+      "bloom_dates_inside_window": [
+       138,
+       166
+      ],
+      "ripening_dates_inside_window": [
+       160,
+       160
+      ],
+      "bloom_midpoint_to_harvest_midpoint_days": 68.5,
+      "flowering_start_minus_florida_median_days": 0.0,
+      "flowering_midpoint_minus_florida_median_days": 16.0,
+      "harvest_start_minus_florida_ripening_median_days": -4.5,
+      "flowering_midpoint_day": 72.0
+     },
+     "2022": {
+      "flowering": [
+       "2022-01-09",
+       "2022-03-19"
+      ],
+      "harvest": [
+       "2022-04-22",
+       "2022-05-28"
+      ],
+      "bloom_midpoint_minus_observed_median_days": -17.4,
+      "harvest_midpoint_minus_observed_median_days": -0.8,
+      "bloom_dates_inside_window": [
+       153,
+       182
+      ],
+      "ripening_dates_inside_window": [
+       175,
+       176
+      ],
+      "bloom_midpoint_to_harvest_midpoint_days": 86.5,
+      "flowering_start_minus_florida_median_days": -40.0,
+      "flowering_midpoint_minus_florida_median_days": -5.5,
+      "harvest_start_minus_florida_ripening_median_days": -14.3,
+      "flowering_midpoint_day": 43.5
+     }
+    },
+    "model_flowering_midpoint_2022_minus_2021_days": -28.5
+   },
+   "200": {
+    "years": {
+     "2021": {
+      "flowering": [
+       "2021-02-26",
+       "2021-03-30"
+      ],
+      "harvest": [
+       "2021-05-02",
+       "2021-06-10"
+      ],
+      "bloom_midpoint_minus_observed_median_days": 7.0,
+      "harvest_midpoint_minus_observed_median_days": 11.1,
+      "bloom_dates_inside_window": [
+       133,
+       166
+      ],
+      "ripening_dates_inside_window": [
+       160,
+       160
+      ],
+      "bloom_midpoint_to_harvest_midpoint_days": 68.5,
+      "flowering_start_minus_florida_median_days": 1.0,
+      "flowering_midpoint_minus_florida_median_days": 17.0,
+      "harvest_start_minus_florida_ripening_median_days": -3.5,
+      "flowering_midpoint_day": 73.0
+     },
+     "2022": {
+      "flowering": [
+       "2022-02-21",
+       "2022-03-30"
+      ],
+      "harvest": [
+       "2022-04-29",
+       "2022-06-03"
+      ],
+      "bloom_midpoint_minus_observed_median_days": 9.6,
+      "harvest_midpoint_minus_observed_median_days": 5.8,
+      "bloom_dates_inside_window": [
+       138,
+       182
+      ],
+      "ripening_dates_inside_window": [
+       176,
+       176
+      ],
+      "bloom_midpoint_to_harvest_midpoint_days": 66.0,
+      "flowering_start_minus_florida_median_days": 3.0,
+      "flowering_midpoint_minus_florida_median_days": 21.5,
+      "harvest_start_minus_florida_ripening_median_days": -7.3,
+      "flowering_midpoint_day": 70.5
+     }
+    },
+    "model_flowering_midpoint_2022_minus_2021_days": -2.5
+   },
+   "300": {
+    "years": {
+     "2021": {
+      "flowering": [
+       "2021-03-01",
+       "2021-04-05"
+      ],
+      "harvest": [
+       "2021-05-04",
+       "2021-06-12"
+      ],
+      "bloom_midpoint_minus_observed_median_days": 11.5,
+      "harvest_midpoint_minus_observed_median_days": 13.1,
+      "bloom_dates_inside_window": [
+       104,
+       166
+      ],
+      "ripening_dates_inside_window": [
+       158,
+       160
+      ],
+      "bloom_midpoint_to_harvest_midpoint_days": 66.0,
+      "flowering_start_minus_florida_median_days": 4.0,
+      "flowering_midpoint_minus_florida_median_days": 21.5,
+      "harvest_start_minus_florida_ripening_median_days": -1.5,
+      "flowering_midpoint_day": 77.5
+     },
+     "2022": {
+      "flowering": [
+       "2022-03-09",
+       "2022-04-13"
+      ],
+      "harvest": [
+       "2022-05-07",
+       "2022-06-10"
+      ],
+      "bloom_midpoint_minus_observed_median_days": 24.6,
+      "harvest_midpoint_minus_observed_median_days": 13.2,
+      "bloom_dates_inside_window": [
+       49,
+       182
+      ],
+      "ripening_dates_inside_window": [
+       142,
+       176
+      ],
+      "bloom_midpoint_to_harvest_midpoint_days": 58.5,
+      "flowering_start_minus_florida_median_days": 19.0,
+      "flowering_midpoint_minus_florida_median_days": 36.5,
+      "harvest_start_minus_florida_ripening_median_days": 0.7,
+      "flowering_midpoint_day": 85.5
+     }
+    },
+    "model_flowering_midpoint_2022_minus_2021_days": 8.0
+   },
+   "400": {
+    "years": {
+     "2021": {
+      "flowering": [
+       "2021-03-11",
+       "2021-04-09"
+      ],
+      "harvest": [
+       "2021-05-08",
+       "2021-06-14"
+      ],
+      "bloom_midpoint_minus_observed_median_days": 18.5,
+      "harvest_midpoint_minus_observed_median_days": 16.1,
+      "bloom_dates_inside_window": [
+       53,
+       166
+      ],
+      "ripening_dates_inside_window": [
+       103,
+       160
+      ],
+      "bloom_midpoint_to_harvest_midpoint_days": 62.0,
+      "flowering_start_minus_florida_median_days": 14.0,
+      "flowering_midpoint_minus_florida_median_days": 28.5,
+      "harvest_start_minus_florida_ripening_median_days": 2.5,
+      "flowering_midpoint_day": 84.5
+     },
+     "2022": {
+      "flowering": [
+       "2022-03-15",
+       "2022-04-14"
+      ],
+      "harvest": [
+       "2022-05-09",
+       "2022-06-11"
+      ],
+      "bloom_midpoint_minus_observed_median_days": 28.1,
+      "harvest_midpoint_minus_observed_median_days": 14.8,
+      "bloom_dates_inside_window": [
+       35,
+       182
+      ],
+      "ripening_dates_inside_window": [
+       106,
+       176
+      ],
+      "bloom_midpoint_to_harvest_midpoint_days": 56.5,
+      "flowering_start_minus_florida_median_days": 25.0,
+      "flowering_midpoint_minus_florida_median_days": 40.0,
+      "harvest_start_minus_florida_ripening_median_days": 2.7,
+      "flowering_midpoint_day": 89.0
+     }
+    },
+    "model_flowering_midpoint_2022_minus_2021_days": 4.5
+   }
+  },
+  "other_sites": {
+   "us-ms-poplarville": {
+    "published_bloom_months": [
+     3
+    ],
+    "by_requirement": {
+     "50": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "03 Jan",
+       "08 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 1,
+      "winters_with_bloom_freeze": 14
+     },
+     "100": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "21 Jan",
+       "13 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 3,
+      "winters_with_bloom_freeze": 11
+     },
+     "150": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "22 Jan",
+       "19 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 6,
+      "winters_with_bloom_freeze": 10
+     },
+     "200": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "12 Feb",
+       "27 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 9,
+      "winters_with_bloom_freeze": 7
+     },
+     "300": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "27 Feb",
+       "01 Apr"
+      ],
+      "winters_bloom_midpoint_in_published_months": 11,
+      "winters_with_bloom_freeze": 6
+     },
+     "400": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "01 Mar",
+       "02 Apr"
+      ],
+      "winters_bloom_midpoint_in_published_months": 13,
+      "winters_with_bloom_freeze": 3
+     }
+    }
+   },
+   "us-fl-waldo": {
+    "published_bloom_months": [
+     2,
+     3
+    ],
+    "by_requirement": {
+     "50": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "22 Jan",
+       "24 Feb"
+      ],
+      "winters_bloom_midpoint_in_published_months": 10,
+      "winters_with_bloom_freeze": 4
+     },
+     "100": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "07 Feb",
+       "09 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 14,
+      "winters_with_bloom_freeze": 3
+     },
+     "150": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "12 Feb",
+       "16 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 15,
+      "winters_with_bloom_freeze": 2
+     },
+     "200": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "23 Feb",
+       "20 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 14,
+      "winters_with_bloom_freeze": 1
+     },
+     "300": {
+      "winters_with_calendar": 11,
+      "median_flowering": [
+       "03 Mar",
+       "28 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 9,
+      "winters_with_bloom_freeze": 0
+     },
+     "400": {
+      "winters_with_calendar": 7,
+      "median_flowering": [
+       "13 Mar",
+       "04 Apr"
+      ],
+      "winters_bloom_midpoint_in_published_months": 5,
+      "winters_with_bloom_freeze": 0
+     }
+    }
+   },
+   "us-fl-citra": {
+    "published_bloom_months": [
+     2,
+     3
+    ],
+    "by_requirement": {
+     "50": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "25 Jan",
+       "24 Feb"
+      ],
+      "winters_bloom_midpoint_in_published_months": 10,
+      "winters_with_bloom_freeze": 3
+     },
+     "100": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "04 Feb",
+       "09 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 12,
+      "winters_with_bloom_freeze": 3
+     },
+     "150": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "15 Feb",
+       "13 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 14,
+      "winters_with_bloom_freeze": 1
+     },
+     "200": {
+      "winters_with_calendar": 14,
+      "median_flowering": [
+       "20 Feb",
+       "17 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 14,
+      "winters_with_bloom_freeze": 1
+     },
+     "300": {
+      "winters_with_calendar": 10,
+      "median_flowering": [
+       "28 Feb",
+       "27 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 8,
+      "winters_with_bloom_freeze": 0
+     },
+     "400": {
+      "winters_with_calendar": 5,
+      "median_flowering": [
+       "24 Feb",
+       "28 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 4,
+      "winters_with_bloom_freeze": 0
+     }
+    }
+   },
+   "us-ga-alma": {
+    "published_bloom_months": [
+     2,
+     3
+    ],
+    "by_requirement": {
+     "50": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "09 Jan",
+       "13 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 11,
+      "winters_with_bloom_freeze": 11
+     },
+     "100": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "03 Feb",
+       "19 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 13,
+      "winters_with_bloom_freeze": 8
+     },
+     "150": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "07 Feb",
+       "19 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 15,
+      "winters_with_bloom_freeze": 8
+     },
+     "200": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "14 Feb",
+       "26 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 15,
+      "winters_with_bloom_freeze": 8
+     },
+     "300": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "01 Mar",
+       "03 Apr"
+      ],
+      "winters_bloom_midpoint_in_published_months": 14,
+      "winters_with_bloom_freeze": 5
+     },
+     "400": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "07 Mar",
+       "06 Apr"
+      ],
+      "winters_bloom_midpoint_in_published_months": 12,
+      "winters_with_bloom_freeze": 2
+     }
+    }
+   },
+   "us-nc-burgaw": {
+    "published_bloom_months": [
+     3,
+     4
+    ],
+    "by_requirement": {
+     "50": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "31 Jan",
+       "05 Apr"
+      ],
+      "winters_bloom_midpoint_in_published_months": 8,
+      "winters_with_bloom_freeze": 11
+     },
+     "100": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "11 Feb",
+       "07 Apr"
+      ],
+      "winters_bloom_midpoint_in_published_months": 11,
+      "winters_with_bloom_freeze": 10
+     },
+     "150": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "20 Feb",
+       "07 Apr"
+      ],
+      "winters_bloom_midpoint_in_published_months": 13,
+      "winters_with_bloom_freeze": 9
+     },
+     "200": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "24 Feb",
+       "11 Apr"
+      ],
+      "winters_bloom_midpoint_in_published_months": 14,
+      "winters_with_bloom_freeze": 9
+     },
+     "300": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "05 Mar",
+       "15 Apr"
+      ],
+      "winters_bloom_midpoint_in_published_months": 15,
+      "winters_with_bloom_freeze": 7
+     },
+     "400": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "16 Mar",
+       "22 Apr"
+      ],
+      "winters_bloom_midpoint_in_published_months": 15,
+      "winters_with_bloom_freeze": 5
+     }
+    }
+   },
+   "us-fl-plant-city": {
+    "published_bloom_months": [
+     1,
+     2
+    ],
+    "by_requirement": {
+     "50": {
+      "winters_with_calendar": 15,
+      "median_flowering": [
+       "29 Jan",
+       "23 Feb"
+      ],
+      "winters_bloom_midpoint_in_published_months": 12,
+      "winters_with_bloom_freeze": 1
+     },
+     "100": {
+      "winters_with_calendar": 12,
+      "median_flowering": [
+       "12 Feb",
+       "05 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 7,
+      "winters_with_bloom_freeze": 0
+     },
+     "150": {
+      "winters_with_calendar": 10,
+      "median_flowering": [
+       "20 Feb",
+       "15 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 4,
+      "winters_with_bloom_freeze": 0
+     },
+     "200": {
+      "winters_with_calendar": 3,
+      "median_flowering": [
+       "11 Feb",
+       "01 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 2,
+      "winters_with_bloom_freeze": 0
+     },
+     "300": {
+      "winters_with_calendar": 1,
+      "median_flowering": [
+       "11 Feb",
+       "09 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 1,
+      "winters_with_bloom_freeze": 0
+     },
+     "400": {
+      "winters_with_calendar": 1,
+      "median_flowering": [
+       "06 Mar",
+       "29 Mar"
+      ],
+      "winters_bloom_midpoint_in_published_months": 0,
+      "winters_with_bloom_freeze": 0
+     }
+    }
+   }
+  }
+ }
+}

@@ -1,5 +1,18 @@
 # Project progress log
 
+## 2026-12-06: Verification of the Gemini research notes (`gemini/research`)
+
+- **Request.** The user asked for the Gemini notes to be verified, with a view on what would make the analysis more correct. The worry is the research, not speed or hosting.
+- **Checked.** Four read-only agents compared 202 claims with their sources: 133 hold, 52 hold in part, 9 are wrong, 4 have no support and 4 were not checked. By group: IBO page citations 73 of 104, literature claims 11 of 26 (89 of 92 DOIs lead to the cited paper), server measurements 18 of 29, code claims 31 of 43. The notes' benchmark statistics all recompute from `benchmark.json`.
+- **Found.** The diagnosis holds: one plant model for all sites, a grid that misleads at coasts and mountains, a 50% listing rule that hides one-in-four freezes, and a scan that cannot choose. The v4 proposal should wait: its 40 of 46 pass mark is circular, its AUROC 0.75 pass mark had no baseline, the paper cited for its reduced model does not say so, and its coastal weather fix holds at one site only. Four of nine reported code defects cannot change a real result. The 2024 IBO text file is complete.
+- **New tests on held data.**
+  - **Observed dates at Poplarville** (USDA-ARS, 187 genotypes, 2021 and 2022): with the 50-hour chill switch the modelled bloom is 14 and 35 days early and swings 26 days between years, against 3 days observed. Near 200 hours the swing is 2.5 days. Harvest is within 4 to 11 days either way.
+  - **Production system:** chill portions beat chill hours by 3 sites of 46 when cut-offs are fitted on other regions.
+  - **Insured freeze losses:** today's model scores AUROC 0.57 over 141 county-years; station night minimums score 0.59.
+- **Recommended, not approved.** Observed dates and a baseline first, then chill classes in place of the single 50-hour switch, then a station comparison of weather options. Five decisions for the user and supervisor are in section 9 of the review.
+- **Written (`docs/research/2026-12-06-gemini/review/`).** `verification_review.md`, the four check reports in `checks/`, and `verification_checks.py` with its output `verification_checks.json`. `HANDOVER.md` was updated. Nothing in the model, the app, `main` or the server changed.
+- **Checks.** The script ran on the server from a staging copy of `code/` and reproduced the hand-computed figures; the staging folder was removed and the four `blueberry-` services stayed active. The review folder passed the private-pattern scan.
+
 ## 2026-12-06: Independent research takeover and v4 redesign proposal (`gemini/research`)
 
 - **Request.** The user asked Gemini to take over the research side of the project on a new branch `gemini/research`, absorb the repository, private inputs, code, live app, all held IBO editions (2010 to 2026), primary blueberry literature, and comparable tools using two parallel swarms (Gemini 4 Neon Extra High and Gemini 4 Carbon High) that debate and peer-review each other, write six plain-English documents to `docs/research/2026-12-06-gemini/`, and stop for approval before editing code, `main`, or the server.
