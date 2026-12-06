@@ -1,5 +1,12 @@
 # Project progress log
 
+## 2026-12-06: Project brief in AGENTS.md for other agents
+
+- **Request.** The user wants to hand the whole project to a Gemini agent in Google Antigravity: what has been done, the goal, the meeting transcripts and where everything is, written into `AGENTS.md` and published, plus a prompt asking that agent to research the problem afresh and propose better predictions.
+- **Changed.** `AGENTS.md` keeps the working rules and adds a compact brief: the goal, what exists, accuracy and known weaknesses, meeting decisions, open decisions, file locations (this Mac, GitHub, the lab server, the IBO reports, private inputs) and a reading map. Antigravity loads a root `AGENTS.md` on every turn and truncates rule files above 24,000 bytes, so the brief is about 17 KB and links to the detailed documents.
+- **Private inputs.** The three transcripts the user pasted into chat (2026-09-12, 2026-09-16 and 2026-10-13) were saved to the git-ignored `private/transcripts/` with a README; the earlier August and September sessions exist only as `REQUIREMENTS.md`. The repository is public, so the transcripts and the private-name scan list stay local, and `.gitignore` now excludes `/private/`.
+- **Checks.** Facts come from `HANDOVER.md`, `REQUIREMENTS.md`, the benchmark and a listing of the server's IBO report folder. The file size was measured, and the staged diff passed the scan.
+
 ## 2026-10-18: Evergreen expert review page
 
 - **Request.** The user has a meeting with an evergreen blueberry expert and asked for an HTML report the expert can read and comment on, covering how the tool calculates evergreen sites and how it calculates the other systems.

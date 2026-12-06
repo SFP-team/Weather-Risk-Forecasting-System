@@ -20,3 +20,5 @@ node_modules/
 /Southern_Brazil_Blueberry_Technical_Report.html
 /blueberry_climate_analog_workflow.R
 /southern_brazil_blueberry_climate_analogs.R
+# Private agent inputs: meeting transcripts and scan patterns. Local only; see private/README.md.
+/private/
